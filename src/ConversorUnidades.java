@@ -13,6 +13,11 @@ public class ConversorUnidades {
     return (celsius * FACTOR_CONVERSION_FAHRENHEIT) + PUNTO_CONGELACION_FAHRENHEIT;
   }
 
+  // Módulo 3 - Felipe Martinez (feature/kg-a-libras)
+    public double convertirKilogramosALibras(double kilogramos) {
+        return 0;
+    }
+    
     // Módulo 4 - Ivan Solano  (feature/cm-a-pulgadas)
     public double convertirCentimetrosAPulgadas(double centimetros) {
     return centimetros * 0.393701;
