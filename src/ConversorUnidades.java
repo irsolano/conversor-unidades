@@ -5,9 +5,9 @@ public class ConversorUnidades {
 
   // Módulo 1 - Ivan Solano (feature/km-a-millas)
   public double convertirKilometrosAMillas(double kilometros) {
-    return 0;
-  }
-
+    final double FACTOR_KM_A_MILLAS = 0.621371;
+    return kilometros * FACTOR_KM_A_MILLAS;
+}
   // Módulo 2 - laura Ramirez (feature/celsius-a-fahrenheit)
   public double convertirCelsiusAFahrenheit(double celsius) {
     return (celsius * FACTOR_CONVERSION_FAHRENHEIT) + PUNTO_CONGELACION_FAHRENHEIT;
