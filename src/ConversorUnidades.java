@@ -15,7 +15,8 @@ public class ConversorUnidades {
 
   // Módulo 3 - Felipe Martinez (feature/kg-a-libras)
   public double convertirKilogramosALibras(double kilogramos) {
-    return 0;
+    final double FACTOR_KG_A_LIBRAS = 2.20462;
+    return kilogramos * FACTOR_KG_A_LIBRAS;
   }
 
   // Módulo 4 - Ivan Solano (feature/cm-a-pulgadas)
