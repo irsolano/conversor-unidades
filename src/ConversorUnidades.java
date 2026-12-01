@@ -18,9 +18,12 @@ public class ConversorUnidades {
     final double FACTOR_KG_A_LIBRAS = 2.20462;
     return kilogramos * FACTOR_KG_A_LIBRAS;
   }
-
-  // Módulo 4 - Ivan Solano (feature/cm-a-pulgadas)
+  // Módulo 4 - Ivan Solano  (feature/cm-a-pulgadas)
+  
   public double convertirCentimetrosAPulgadas(double centimetros) {
-    return 0;
-  }
+    final double FACTOR_CM_A_PUL = 0.393701;
+    return centimetros * FACTOR_CM_A_PUL;
+    }
+
+
 }
